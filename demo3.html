@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FORM</title>
+</head>
+<!--BAI TAP 1-->
+<!--<body>-->
+<!--    <form method="get" action="#" style="width: 300px">-->
+<!--        <h2 style="color: coral" align="center">Đăng nhập</h2>-->
+<!--        <table border="1px" cellspacing="0" style="background-color: lightskyblue">-->
+<!--            <tr>-->
+<!--                <td>-->
+<!--                    <label for ="username">-->
+<!--                        Mã người dùng-->
+<!--                    </label>-->
+<!--                </td>-->
+<!--                <td>-->
+<!--                    <input type="text" id="username">-->
+<!--                </td>-->
+<!--            </tr>-->
+<!--            <tr>-->
+<!--                <td>-->
+<!--                    <label for="password">-->
+<!--                        Mật khẩu-->
+<!--                    </label>-->
+<!--                </td>-->
+<!--                <td>-->
+<!--                    <input type="password" id="password">-->
+<!--                </td>-->
+<!--            </tr>-->
+<!--            <tr>-->
+<!--                <td colspan="2" align="center">-->
+<!--                    <input type="button" value="Đồng ý"-->
+<!--                           onclick="-->
+<!--                           //alert('Hello, World');-->
+<!--                           var a = document.getElementById('username').value;-->
+<!--                                   document.getElementById('info').innerText = a;"-->
+<!--                </td>-->
+<!--            </tr>-->
+<!--            <tr>-->
+<!--                <td id = "info" colspan = "2" style="text-align: center ; color: blue"></td>-->
+<!--            </tr>-->
+<!--        </table>-->
+<!--    </form>-->
+<!--</body>-->
+
+<!--BAI TAP 2-->
+<!--<body>-->
+<!--<form method="get" action="#">-->
+<!--    <table border="1px" cellspacing="0" style="background-color: lightgreen ; color: green">-->
+<!--        <caption style="color: green"><b>Phiếu đăng ký tham gia chương trình khuyến mãi</b></caption>-->
+<!--        <tr>-->
+<!--            <td><label for="fullname">Họ và Tên</label></td>-->
+<!--            <td>-->
+<!--                <input type="text" id="fullname">-->
+<!--            </td>-->
+<!--        </tr>-->
+<!--        <tr>-->
+<!--            <td><label for="address">Địa chỉ</label></td>-->
+<!--            <td>-->
+<!--                <input type="text" id="address">-->
+<!--            </td>-->
+<!--        </tr>-->
+<!--        <tr>-->
+<!--            <td><label for="phone">Điện thoại</label></td>-->
+<!--            <td>-->
+<!--                <input type="tel" id="phone">-->
+<!--            </td>-->
+<!--        </tr>-->
+<!--        <tr>-->
+<!--            <td>Phái</td>-->
+<!--            <td>-->
+<!--                <input type="radio" id = "male" name="gender"> <label for id="male">Nam</label>-->
+<!--                <input type="radio" id = "female" name="gender"> <label for id="female">Nữ</label>-->
+<!--            </td>-->
+<!--        </tr>-->
+<!--        <tr>-->
+<!--            <td><label for="jobs">Nghề nghiệp</label></td>-->
+<!--            <td>-->
+<!--                <select id="jobs">-->
+<!--                    <option>Bác sĩ</option>-->
+<!--                    <option>Kĩ sư</option>-->
+<!--                    <option selected>Giáo viên</option>-->
+<!--                    <option>Khác</option>-->
+<!--                </select>-->
+<!--            </td>-->
+<!--        </tr>-->
+<!--        <tr>-->
+<!--            <td><label for="objects">Chọn sản phẩm tham gia</td>-->
+<!--            <td>-->
+<!--                <select multiple id="objects">-->
+<!--                    <option>Kem đánh răng</option>-->
+<!--                    <option>Bột giặt</option>-->
+<!--                    <option>Dầu gội đầu</option>-->
+<!--                    <option>Sữa tắm</option>-->
+<!--                </select>-->
+<!--            </td>-->
+<!--        </tr>-->
+<!--        <tr>-->
+<!--            <td><label for="people">Số người dự đoán tham gia</label></td>-->
+<!--            <td>-->
+<!--                <input type="number" id="people">-->
+<!--            </td>-->
+<!--        </tr>-->
+<!--        <tr>-->
+<!--            <td colspan="2" align="center">-->
+<!--                <button type="button" onclick="document.getElementById('info').innerText = 'Bạn đã đăng ký thành công!!!'">-->
+<!--                    Đồng ý-->
+<!--                </button>-->
+<!--            </td>-->
+<!--        </tr>-->
+<!--        <tr>-->
+<!--            <td colspan="2" id="info" style="color: red" align="center"></td>-->
+<!--        </tr>-->
+<!--    </table>-->
+<!--</form>-->
+<!--</body>-->
+
+<!--BAI TAP 3-->
+<!--<body>-->
+<!--<form method="get" action="#" style="width: 400px">-->
+<!--    <h2 style="color: darkblue" align="center"><b>Đăng ký du lịch</b></h2>-->
+<!--    <table border="1px" cellspacing="0" style="background-color: lightyellow ; color: blue">-->
+<!--        <tr>-->
+<!--            <td><label for="fullname">Họ và Tên</label></td>-->
+<!--            <td><input type="text" id="fullname"></td>-->
+<!--        </tr>-->
+<!--        <tr>-->
+<!--            <td><label for="address">Địa chỉ</label></td>-->
+<!--            <td><input type="text" id="address"></td>-->
+<!--        </tr>-->
+<!--        <tr>-->
+<!--            <td><label for="telephone">Điện thoại</label></td>-->
+<!--            <td><input type="tel" id="telephone"></td>-->
+<!--        </tr>-->
+<!--        <tr>-->
+<!--            <td><label for="customer">Khách Việt Nam</label></td>-->
+<!--            <td><input type="checkbox" checked id="customer"></td>-->
+<!--        </tr>-->
+<!--        <tr>-->
+<!--            <td><label for="city">Chọn Tour</label></td>-->
+<!--            <td>-->
+<!--                <select id="city">-->
+<!--                    <optgroup label="Miền Bắc" style="font-style: italic">-->
+<!--                        <option name="Miền Bắc" style="font-style: normal">Hà Nội - Hạ Long - SaPa</option>-->
+<!--                        <option name="Miền Bắc" style="font-style: normal">Hà Nội - Chùa Hương - Ninh Bình</option>-->
+<!--                        <option name="Miền Bắc" style="font-style: normal">Hà Nội - Cát Bà - Tuấn Châu</option>-->
+<!--                    </optgroup>-->
+<!--                    <optgroup label="Miền Trung" style="font-style: italic">-->
+<!--                        <option name="Miền Trung" style="font-style: normal">Huế - Bạch Mã - Đà Nẵng</option>-->
+<!--                        <option name="Miền Trung" style="font-style: normal">Nha Trang - Đà Lạt</option>-->
+<!--                        <option name="Miền Trung" selected style="font-style: normal">Buôn Mê Thuột - Gia Lai - Kon Tum</option>-->
+<!--                    </optgroup>-->
+<!--                    <optgroup label="Miền Nam" style="font-style: italic">-->
+<!--                        <option name="Miền Nam" style="font-style: normal">TP.HCM - Cần Thơ - Cà Mau</option>-->
+<!--                        <option name="Miền Nam" style="font-style: normal">TP.HCM - Mỹ Tho</option>-->
+<!--                    </optgroup>-->
+<!--                </select>-->
+<!--            </td>-->
+<!--        </tr>-->
+<!--        <tr>-->
+<!--            <td>Phương tiện</td>-->
+<!--            <td>-->
+<!--                <input type="radio" id="plane"><label for="plane">Máy bay</label>-->
+<!--                <input type="radio" id="car"><label for="car">Xe ô tô</label>-->
+<!--            </td>-->
+<!--        </tr>-->
+<!--        <tr>-->
+<!--            <td colspan="2">-->
+<!--                <fieldset style="border-color: red ; width: 250px ; height: 55px ; text-align: center ; margin-left: auto ; margin-right: auto">-->
+<!--                    <legend style="color: orange ; text-align: left"><i>Số lượng đoàn khách</i></legend>-->
+<!--                    <label>Người lớn</label><input type="number" id="parents" style="width: 50px">-->
+<!--                    <label>Trẻ em</label><input type="number" id="children" style="width: 50px">-->
+<!--                </fieldset>-->
+<!--            </td>-->
+<!--        </tr>-->
+<!--        <tr>-->
+<!--            <td><label for="notes">Ghi chú thêm</label></td>-->
+<!--            <td>-->
+<!--              <textarea id="notes"></textarea>-->
+<!--            </td>-->
+<!--        </tr>-->
+<!--        <tr>-->
+<!--            <td colspan="2" align="center">-->
+<!--                <button type="button" onclick="document.getElementById('info').innerText = 'Bạn đã đăng ký thành công!!!'">-->
+<!--                    Đồng Ý-->
+<!--                </button>-->
+<!--            </td>-->
+<!--        </tr>-->
+<!--        <tr>-->
+<!--            <td colspan="2" id="info" style="color: orange" align="center"></td>-->
+<!--        </tr>-->
+<!--    </table>-->
+<!--</form>-->
+<!--</body>-->
+</html>

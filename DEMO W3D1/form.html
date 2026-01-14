@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<!--form đăng nhập-->
+<!--<form method="POST" action="">-->
+<!--    <h1>Đăng nhập</h1>-->
+<!--    <label for="username">Nhập username: </label>-->
+<!--    <input type="text" id="username" name="username">-->
+<!--    <br>-->
+<!--    <label for="password">Nhập password: </label>-->
+<!--    <input type="password" id="password" name="password">-->
+<!--    <br>-->
+<!--    <input type="submit">-->
+<!--</form>-->
+
+<!--form Phiếu thăm dò ý kiến-->
+<!--<form method="get" action="#">-->
+<!--    <h3>PHIẾU THĂM DÒ Ý KIẾN</h3>-->
+<!--    <label for="username">Tến đăng nhập:</label>-->
+<!--    <input type="text" id="username">-->
+<!--    Giới tính: <input type="radio" name="gender"> Nam <input type="radio" name="gender"> Nữ-->
+<!--    <br>-->
+<!--    Những mục bạn thường quan tâm trên Internet:-->
+<!--    <div style="margin-left: 80px">-->
+<!--        <input type="checkbox" name="hobbies"> Tin tức <br>-->
+<!--        <input type="checkbox" name="hobbies"> Giải trí <br>-->
+<!--        <input type="checkbox" name="hobbies"> Học tập <br>-->
+<!--        <input type="checkbox" name="hobbies"> Mục khác <br>-->
+<!--        <input type="submit" value="Gửi đi">-->
+<!--        <button type="reset">Phục hồi</button>-->
+<!--    </div>-->
+<!--</form>-->
+
+<!--Nhấn Ctrl + click vào option để chọn nhiều-->
+<!--<label for="courses">Chọn môn học</label>-->
+<!--<select id="courses" multiple>-->
+<!--    <option>Ngôn ngữ lập trình C</option>-->
+<!--    <option selected>Thiết kế Website</option>-->
+<!--    <option>Lập trình PHP</option>-->
+<!--</select>-->
+
+<!--
+table gom row và column
+column: cot doc, dinh nghia tieu de cot (cau truc cua bang)
+row: hang ngang, dinh nghia gia tri the hien cua cot (du lieu cua bang)
+-->
+<!--<table>-->
+<!--    <caption></caption> &lt;!&ndash; dinh nghia tieu de bang &ndash;&gt;-->
+<!--    <thead>-->
+<!--        <tr> &lt;!&ndash; dinh nghia 1 dong &ndash;&gt;-->
+<!--            <th></th> &lt;!&ndash; dinh nghia 1 cot &ndash;&gt;-->
+<!--            <th></th>-->
+<!--            <th></th>-->
+<!--        </tr>-->
+<!--    </thead> &lt;!&ndash; dinh nghia cau truc cua bang &ndash;&gt;-->
+<!--    <tbody>-->
+<!--        <tr>-->
+<!--            <td></td> &lt;!&ndash; dinh nghia 1 the hien cua cot &ndash;&gt;-->
+<!--            <td></td>-->
+<!--            <td></td>-->
+<!--        </tr>-->
+<!--    </tbody> &lt;!&ndash; dinh nghia du lieu cua bang &ndash;&gt;-->
+<!--    <tfoot>-->
+<!--        <tr>-->
+<!--            <td colspan="3"></td> &lt;!&ndash; noi 3 cot thanh 1 &ndash;&gt;-->
+<!--        </tr>-->
+<!--        <tr>-->
+<!--            <td rowspan="2"></td> &lt;!&ndash; noi 2 hang thanh 1 &ndash;&gt;-->
+<!--            <td></td>-->
+<!--            <td></td>-->
+<!--        </tr>-->
+<!--        <tr>-->
+<!--            <td></td>-->
+<!--            <td></td>-->
+<!--        </tr>-->
+<!--    </tfoot> &lt;!&ndash; dinh nghia bao cao, thong ke lien quan toi bang &ndash;&gt;-->
+<!--</table>-->
+
+<form>
+    <table border="1px" cellspacing="0" width="200px">
+        <tr>
+            <td colspan="2">ĐĂNG KÝ</td>
+        </tr>
+        <tr>
+            <td><label for="fullname">Full name</label></td>
+            <td><input type="text" id="fullname" placeholder="Nhập fullname"></td>
+        </tr>
+        <tr>
+            <td><label>Username</label></td>
+            <td><input type="text" id="user" placeholder="Nhập tên"></td>
+        </tr>
+        <tr>
+            <td><label for="password">Password</label></td>
+            <td><input type="password" id="password" placeholder="Nhập mật khẩu"></td>
+        <tr>
+            <td><label for="avatar">Avatar</label></td>
+            <td><input type="file" id="avatar"></td>
+        </tr>
+        <tr>
+            <td><input type="reset"></td>
+            <td><input type="submit" value="OK"></td>
+        </tr>
+    </table>
+</form>
+</body>
+</html>
